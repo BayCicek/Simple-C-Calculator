@@ -1,0 +1,10 @@
+C:\Users\user\Desktop\C#\Hesap makinesi\bin\Debug\Hesap makinesi.exe.config
+C:\Users\user\Desktop\C#\Hesap makinesi\bin\Debug\Hesap makinesi.exe
+C:\Users\user\Desktop\C#\Hesap makinesi\bin\Debug\Hesap makinesi.pdb
+C:\Users\user\Desktop\C#\Hesap makinesi\obj\Debug\Hesap makinesi.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\C#\Hesap makinesi\obj\Debug\Hesap_makinesi.Form1.resources
+C:\Users\user\Desktop\C#\Hesap makinesi\obj\Debug\Hesap_makinesi.Properties.Resources.resources
+C:\Users\user\Desktop\C#\Hesap makinesi\obj\Debug\Hesap makinesi.csproj.GenerateResource.cache
+C:\Users\user\Desktop\C#\Hesap makinesi\obj\Debug\Hesap makinesi.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\C#\Hesap makinesi\obj\Debug\Hesap makinesi.exe
+C:\Users\user\Desktop\C#\Hesap makinesi\obj\Debug\Hesap makinesi.pdb
